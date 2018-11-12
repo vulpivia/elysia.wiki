@@ -5,3 +5,8 @@ The character that the player controls. The player can choose a name at the begi
 
 ## Vex
 A vivacious boy that the hero meets at the beginning of his journey.
+
+## Side Characters
+
+### Joshua Collier
+The scientists that controls the hero's transport to Elysia. He is intelligent and rational.
